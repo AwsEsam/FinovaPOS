@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>1.0.18</version>
-  <url>https://github.com/AwsEsam/FinovaPOS/releases/download/1.0.18/FinovaSetup.msi</url>
-  <changelog>https://github.com/AwsEsam/FinovaPOS/releases/tag/1.0.18</changelog>
+  <version>1.0.0.23</version>
+  <url>https://github.com/AwsEsam/FinovaPOS/releases/download/v1.0.0.23/FinovaPOS_Update_1.0.0.23.zip</url>
+  <changelog>https://raw.githubusercontent.com/AwsEsam/FinovaPOS/refs/heads/main/changelog.html</changelog>
   <mandatory>true</mandatory>
 </item>
